@@ -1,3 +1,5 @@
+<img width="1920" height="1080" alt="Screenshot (972)" src="https://github.com/user-attachments/assets/b7360ab3-ba95-4897-b56f-c36c8c7710a6" />
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
